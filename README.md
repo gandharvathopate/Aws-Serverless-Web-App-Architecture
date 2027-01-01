@@ -8,7 +8,7 @@ This project demonstrates how to design and deploy a modern serverless web appli
 
 ## Architecture Diagram
 
-![AWS Serverless Web Application Architecture](./Images/aws-serverless-web-app-architecture.svg)
+![AWS Serverless Web Application Architecture](./Images/aws-serverless-web-app-architecture.svg) 
 
 ## AWS Services Used
 
